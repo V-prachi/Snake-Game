@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="Snake.css" />
+  </head>
+  <body>
+    <div class="modal">
+      <div class="Welpage">
+        <div>Welcome to snake game</div>
+        <button class="btn">Start Game</button>
+      </div>
+      <div class="Restart">
+          <div>Game Over</div>
+          <button class="btn">ReStart Game</button>
+      </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="info">
+        <div class="highscore achiv">High Score:<span id="hScore">0</span></div>
+        <div class="score achiv">Score:<span id="foodCount"></span></div>
+        <div class="time achiv">Time:<span id="gTime"></span></div>
+      </div>
+      <div class="sheet"></div>
+    </div>
+
+    <script src="Snake.js"></script>
+  </body>
+</html>

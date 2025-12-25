@@ -1,0 +1,99 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+ /* Root's */
+:root{
+  /* colors */
+  --primary-color:rgba(233, 11, 11, 0.852);
+  --border-color:rgba(91, 5, 5, 0.5);
+  /* size */
+  --very-small:4px
+  --small-size: 8px;
+  --extra-small-size: 16px;
+  --large:32px;
+  --extra-large:40px;
+} 
+
+body{
+    background-color: var(--primary-color);
+}
+.container{
+  height: auto;
+  width: 100%;
+  border: 2px solid blue;
+}
+.info{
+  padding: 12px;
+  display: flex;
+  justify-content: space-around;
+}
+.achiv{
+  font-size: var(--very-small);
+  padding: var(--extra-small-size);
+  border: 2px solid var(--border-color);
+  border-radius: var(--large);
+}
+
+.sheet{
+  margin: 20px;
+  height: 80vh;
+  width: 95%;
+  border: 2px solid rgb(174, 174, 174);   
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(30px,1fr)) ;
+  grid-template-rows: repeat(auto-fit,minmax (30px,1fr)) ;
+
+}
+.cells{
+  border: 1px solid var(--primary-color);
+  margin: 0px;
+  padding: 0px;
+  font-size: 12px;
+}
+
+.head{
+ background-color: rgb(255, 255, 255);  
+  border-radius: 20%;
+}
+.food{
+  background-color: black;
+  border-radius: 50%;
+}
+
+.modal{
+  position: fixed;
+  height: 100vh;
+  width: 100vw;
+  background-color: rgba(0, 0, 0, 0.274);
+  backdrop-filter: blur(5px);
+  top:0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.btn{
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  height: 20px;
+  width: 100px;
+  transition: transform 0.9s,background-color 0.9s;
+}
+.btn:hover{
+  transform: scale(1.1);
+  background-color: red;
+}
+.Welpage{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Restart{
+  display: none;
+}
+.sbody{
+  background-color:rgb(115, 115, 214)
+}
