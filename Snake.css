@@ -6,7 +6,8 @@
  /* Root's */
 :root{
   /* colors */
-  --primary-color:rgba(233, 11, 11, 0.852);
+  --primary-color:linear-gradient(#ff3779,#0d0551);
+  --snake-color:linear-gradient(#9600ff,#AEBAF8)
   --border-color:rgba(91, 5, 5, 0.5);
   /* size */
   --very-small:4px
@@ -17,12 +18,11 @@
 } 
 
 body{
-    background-color: var(--primary-color);
+    background:var(--primary-color);
 }
 .container{
   height: auto;
   width: 100%;
-  border: 2px solid blue;
 }
 .info{
   padding: 12px;
@@ -40,7 +40,7 @@ body{
   margin: 20px;
   height: 80vh;
   width: 95%;
-  border: 2px solid rgb(174, 174, 174);   
+  border: 1px solid rgb(174, 174, 174);   
   display: grid;
   grid-template-columns: repeat(auto-fit,minmax(30px,1fr)) ;
   grid-template-rows: repeat(auto-fit,minmax (30px,1fr)) ;
@@ -54,11 +54,11 @@ body{
 }
 
 .head{
- background-color: rgb(255, 255, 255);  
+ background:linear-gradient(#9600ff,#AEBAF8);  
   border-radius: 20%;
 }
 .food{
-  background-color: black;
+  background-color: rgb(232, 226, 226);
   border-radius: 50%;
 }
 
@@ -86,14 +86,23 @@ body{
   transform: scale(1.1);
   background-color: red;
 }
-.Welpage{
-    display: flex;
+.Restart{
+  display: none
+} 
+/* New year card */
+.card{
+  height: 70vh;
+  width: 100vw;
+  color: white;
+  font-size: 3rem;
+  text-shadow: rgb(216, 214, 214);
+  display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 10px;
+  font-family:"Leckerli One", cursive;
 }
-.Restart{
-  display: none;
-}
-.sbody{
-  background-color:rgb(115, 115, 214)
+.newyear{
+  display:none
 }
