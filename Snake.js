@@ -94,7 +94,7 @@ let render=()=>{
             foodCount.innerText=(Number(foodCount.innerText)+2)
             
             // New Year Celebrating card
-if(foodCount.innerText=='2'){
+if(foodCount.innerText=='26'){
    alert('hey high score is 20 and your score is 26 and this is 2026.')
    WelcomePage.style.display='none'
    modal.style.display='none'
